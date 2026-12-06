@@ -48,6 +48,7 @@ Browse and search this list on the [website](https://vaporjawn.dev/awesome-espor
 - [Sportradar eSports API](https://developer.sportradar.com/esports/reference/esports-overview) - Commercial eSports schedules, results and stats from Sportradar's developer portal.
 - [Liquipedia API](https://api.liquipedia.net/) - LiquipediaDB access to structured tournament, team and player data across esports wikis. Auth: API key from the LiquipediaDB dashboard; attribution to Liquipedia is required and automated scraping of HTML pages is not permitted ([terms](https://liquipedia.net/api-terms-of-use)).
 - [FACEIT for Developers](https://docs.faceit.com/) - FACEIT's Data API, SDK and Game Studio documentation for CS2 and other FACEIT-supported games.
+- [GGScore](https://ggscore.net/docs) - CS2 professional match results, upcoming fixtures, maps and player box scores. Auth: X-API-Key. Free tier: 3 successful requests per day; paid plans available.
 - [Overwolf Game Events Provider](https://dev.overwolf.com/) - Real-time in-game events for overlay and companion apps built on the Overwolf platform.
 - [Esports Earnings API](https://www.esportsearnings.com/apidocs) - Prize-money and tournament earnings data by player, team and game. Auth: API key from the Development Area after agreeing to its terms.
 - [Start.gg API](https://developer.start.gg/docs/intro) - GraphQL API for tournaments, entrants and sets, widely used for fighting-game events. Auth: personal token from Developer Settings; limited to 80 requests per 60 seconds and 1,000 objects per request.
@@ -92,6 +93,7 @@ Browse and search this list on the [website](https://vaporjawn.dev/awesome-espor
 - [liquipediapy](https://github.com/c00kie17/liquipediapy) - Python client for Liquipedia data.
 - [python-ballchasing](https://github.com/Rolv-Arild/python-ballchasing) - Python wrapper for the ballchasing.com API, generated from its OpenAPI document. MIT.
 - [Pyrez](https://github.com/luissilva1044894/Pyrez) - Sync and async wrapper for the Hi-Rez APIs (Smite, Paladins, Realm Royale). Marked as being rewritten; last push 2024-09.
+- [GGScore Python SDK](https://github.com/ggscore-org/python-client) - Official sync and async Python client for GGScore CS2 match data. MIT.
 
 ### JavaScript and TypeScript
 
@@ -99,6 +101,7 @@ Browse and search this list on the [website](https://vaporjawn.dev/awesome-espor
 - [Blizzard.js](https://github.com/benweier/blizzard.js) - Promise-based Node.js client for the Blizzard Battle.net APIs, using a client ID and secret. MIT.
 - [HLTV](https://github.com/gigobyte/HLTV) - Unofficial HLTV Node.js API for Counter-Strike matches, teams and rankings. MIT.
 - [valorant.js](https://github.com/liamcottle/valorant.js) - Unofficial Node.js library for the VALORANT in-game API.
+- [GGScore JavaScript SDK](https://github.com/ggscore-org/javascript-client) - Official zero-runtime-dependency JavaScript and TypeScript client for GGScore CS2 match data. MIT.
 
 ### Go
 
