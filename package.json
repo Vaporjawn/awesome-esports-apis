@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "awesome-lint": "^2.2.2",
-    "markdownlint-cli2": "^0.18.1",
+    "markdownlint-cli2": "^0.24.2",
     "marked": "^15.0.12"
   },
   "keywords": [
