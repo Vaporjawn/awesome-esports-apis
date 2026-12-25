@@ -44,6 +44,7 @@ Browse and search this list on the [website](https://vaporjawn.dev/awesome-espor
 
 - [PandaScore](https://developers.pandascore.co/) - Esports fixtures, results, teams, players and live data across many games. Auth: API token. Free plan: 1,000 requests per hour, no credit card; historical and post-match data starts at 400 EUR per game per month (non-betting use).
 - [Abios](https://abiosgaming.com/) - Commercial esports data and odds provider; [API docs](https://docs.abiosgaming.com/). Access is arranged through sales.
+- [OddiseusWire](https://oddiwire.com/docs.html) - Live and pre-match esports odds with no-vig probabilities for League of Legends, Dota 2, CS2, VALORANT and other titles, over REST, with SSE on the top plan and an MCP server. Auth: API key, with a shared demo key. Free plan: 100 calls per day, no card.
 - [GRID](https://grid.gg/) - Official esports data provider. Professional League of Legends and VALORANT teams can [apply for free access](https://grid.gg/open-access/) to official Riot Games esports data; other use is commercial.
 - [Sportradar eSports API](https://developer.sportradar.com/esports/reference/esports-overview) - Commercial eSports schedules, results and stats from Sportradar's developer portal.
 - [Liquipedia API](https://api.liquipedia.net/) - LiquipediaDB access to structured tournament, team and player data across esports wikis. Auth: API key from the LiquipediaDB dashboard; attribution to Liquipedia is required and automated scraping of HTML pages is not permitted ([terms](https://liquipedia.net/api-terms-of-use)).
